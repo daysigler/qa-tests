@@ -1,0 +1,10 @@
+0000000000000000000000000000000000000000 19b126395835c32a5d2caa375b26d836a8b7521e daysigler <daysigler@gmail.com> 1797528704 -0500	commit (initial): init
+19b126395835c32a5d2caa375b26d836a8b7521e 1ef43fda99ef5eb086828b1bae93953433290a25 daysigler <daysigler@gmail.com> 1797529922 -0500	commit (amend): init
+1ef43fda99ef5eb086828b1bae93953433290a25 1ef43fda99ef5eb086828b1bae93953433290a25 daysigler <daysigler@gmail.com> 1797531076 -0500	reset: moving to HEAD
+1ef43fda99ef5eb086828b1bae93953433290a25 1ef43fda99ef5eb086828b1bae93953433290a25 daysigler <daysigler@gmail.com> 1797531617 -0500	reset: moving to HEAD
+1ef43fda99ef5eb086828b1bae93953433290a25 94d4c2b2feec520e1f8c43c3f727d8673c25019c daysigler <daysigler@gmail.com> 1797531756 -0500	commit: fix: gitignore local.md y quitar ignorePath invalido
+94d4c2b2feec520e1f8c43c3f727d8673c25019c 94d4c2b2feec520e1f8c43c3f727d8673c25019c daysigler <daysigler@gmail.com> 1797532297 -0500	reset: moving to HEAD
+94d4c2b2feec520e1f8c43c3f727d8673c25019c 111a3bda706ffde4d2ddba4f38cff9deee4cd9cf daysigler <daysigler@gmail.com> 1797532297 -0500	commit: test5a: sin .a11y-resolver, AGENTS.md en raiz
+111a3bda706ffde4d2ddba4f38cff9deee4cd9cf 111a3bda706ffde4d2ddba4f38cff9deee4cd9cf daysigler <daysigler@gmail.com> 1797532909 -0500	reset: moving to HEAD
+111a3bda706ffde4d2ddba4f38cff9deee4cd9cf 111a3bda706ffde4d2ddba4f38cff9deee4cd9cf daysigler <daysigler@gmail.com> 1797535021 -0500	reset: moving to HEAD
+111a3bda706ffde4d2ddba4f38cff9deee4cd9cf 64bfd3e0603844afbb701ae1b53962ffc02f3971 daysigler <daysigler@gmail.com> 1797535021 -0500	commit: test5b: renombrar AGENTS.md a CLAUDE.md
